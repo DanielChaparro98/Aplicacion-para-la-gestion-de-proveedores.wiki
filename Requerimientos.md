@@ -1,4 +1,4 @@
 | Código | Descripción                                                                                                                                                     | Usuario            | Desarrollador          |
 |--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|------------------------|
-| RQ01   | Yo como usuario quiero que en la aplicación se puedan realizar pedidos a proveedores, consultar el estado de dichos pedidos , cancelar y aplazar dichos pedidos | Kevin Yefrey Rojas | Daniel Felipe Chaparro |
+| RQ01   | Yo como usuario quiero que en la aplicación pueda registrar proveedores | Kevin Yefrey Rojas | Daniel Felipe Chaparro |
 |        |                                                                                                                                                                 |                    |                        |
