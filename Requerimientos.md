@@ -1,3 +1,8 @@
+###Objeto
+Aplicación back office para la gestión de proveedores , se puede cancelar o aplazar un pedido evidenciando el motivo.
+
+
+
 | Código | Descripción                                                                                                                                                                          | Usuario            | Desarrollador          |
 |--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|------------------------|
 | RQ01   | Yo como usuario quiero que en la aplicación pueda realizar el registro de distintos proveedores                                                                                      | Kevin Yefrey Rojas | Daniel Felipe Chaparro |
