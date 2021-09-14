@@ -4,6 +4,6 @@
 Aplicación back office para la gestión de proveedores , se puede cancelar o aplazar un pedido a un proveedor evidenciando el motivo.
 
 
-| Requesito | Version |
+| Requisito | Version |
 |----------------|---------|
 | JDK            | 1.8     |
