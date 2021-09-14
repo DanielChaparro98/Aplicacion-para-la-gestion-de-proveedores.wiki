@@ -1,5 +1,8 @@
 ### Aplicación para la gestión de proveedores
 
-| Requerimientos | Version |
+### Objeto:Aplicación back office para la gestión de proveedores , se puede cancelar o aplazar un pedido evidenciando el motivo.
+
+
+| Requesito | Version |
 |----------------|---------|
 | JDK            | 1.8     |
