@@ -8,4 +8,4 @@
 | RQ06   | Debe ser posible visualizar los pedidos realizados, cancelados ,aplazados y entregados              |
 | RQ07   | Deben mostrarse los proveedores registrados en una tabla                                          |
 | RQ08   | Al seleccionar un proveedor en la tabla debe se posible ver la información completa del proveedor |
-| RQ09   | Al aplazar un pedido , se debe reajustar la nueva fecha de solicitud                              |
+| RQ09   | Al aplazar un pedido , se debe reajustar la nueva fecha de entrega                             |
