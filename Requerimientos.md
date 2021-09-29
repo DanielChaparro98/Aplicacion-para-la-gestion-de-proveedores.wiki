@@ -1,6 +1,6 @@
 
 
-
+[Requerimientos ](https://github.com/DanielChaparro98/Aplicacion-para-la-gestion-de-proveedores/files/7248118/Requerimientos.proyecto.pdf)
 
 | Código | Descripción                                                                                                                                                                          | Usuario            | Desarrollador          |
 |--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|------------------------|
