@@ -1,4 +1,4 @@
-### Almacenar un destino de viaje
+### Registrar proveedor
 ## Identificación
 
 | Campo| Información|
