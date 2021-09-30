@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | DanielChaparro98 - 30/09/2021 |
 | Nombre | Registrar proveedor |
-| Descripción | Se debe autenticar un docente con un correo electrónico y una clave de mínimo 8 caracteres. Si se autentica lo redirige a la pantalla de opciones de docente, si no lo deja en la pantalla de autenticación y presenta mensaje en pantalla "Verifique correo y clave, intente de nuevo"  |
+| Descripción | Se registrara un   |
 | Datos entrada| correo del docente, clave |
 | Datos salida| N/A |
 | Actor | docente|
