@@ -1,3 +1,3 @@
 | Código | Nombre  | Prioridad |
 |--------|---------|-----------|
-| [CU01]   | Ejemplo | Prioridad |
+| [CU01](Ejemplo)   | Ejemplo | Prioridad |
