@@ -3,7 +3,7 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Vinni - 28/09/2021 |
+| Autor | DanielChaparro98 - 30/09/2021 |
 | Nombre | Autenticar docente |
 | Descripción | Se debe autenticar un docente con un correo electrónico y una clave de mínimo 8 caracteres. Si se autentica lo redirige a la pantalla de opciones de docente, si no lo deja en la pantalla de autenticación y presenta mensaje en pantalla "Verifique correo y clave, intente de nuevo"  |
 | Datos entrada| correo del docente, clave |
