@@ -1,6 +1,6 @@
 | Código | Nombre  | Prioridad |
 |--------|---------|-----------|
-| [CU01](CU01 Registrar Proveedor)   | Registrar de proveedor | Alta |
+| [CU01](CU01RegistrarProveedor)   | Registrar de proveedor | Alta |
 | CU02   | Registrar producto           | Alta      |
 | CU03   | Realizar pedido              | Alta      |
 | CU04   | Cancelar pedido              | Media     |
