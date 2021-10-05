@@ -10,8 +10,8 @@
 | Datos salida| N/A |
 | Actor | Usuario |
 | Requerimiento  base  | RQ01|
-| Precondiciones  | N/A|
-| Postcondiciones | N/A |
+| Precondiciones  | El usuario debe ingresar todos los datos requeridos en el formulario del proveedor |
+| Postcondiciones | Se agrega en la base de datos el registro del proveedor con todos los campos diligenciados |
 | Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png)|
 
 ## Flujo
