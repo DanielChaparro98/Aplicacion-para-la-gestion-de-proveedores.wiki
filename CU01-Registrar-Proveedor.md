@@ -21,13 +21,13 @@
 | 1. Digita todos los campos requeridos en el formulario |  |
 | 2. Hacer click sobre botón "Registrar"| 3. Validar que los datos obligatorios no estén vacíos  |
 | | 4. Persistir la información , devolviendo un mensaje "El proveedor fue registrado" |
-| | 5. Mostrar en la pantalla el mensaje de exito en el registro de un proveedor |
+| | 5. Mostrar en la pantalla el mensaje de éxito en el registro de un proveedor |
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de almacenar|
+| 3. Los campos requeridos están vacíos | 3.1. No almaceno el proveedor  |
+|  | 3.2. Mensaje en pantalla "Completar campos requeridos"|
+|  | 3.3. Volver al formulario de registro de proveedor|
