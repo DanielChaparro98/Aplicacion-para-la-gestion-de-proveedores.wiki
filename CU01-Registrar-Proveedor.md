@@ -18,11 +18,11 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digita los datos |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que las fechas sean mayores a hoy|
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
+| 1. Digita todos los campos requeridos en el formulario |  |
+| 2. Hacer click sobre botón "Registrar"| 3. Validar que los datos obligatorios no estén vacíos  |
+| | 4. Persistir la información , devolviendo un mensaje "El proveedor fue registrado" |
+| | 5. Mostrar en la pantalla el mensaje de exito en el registro de un proveedor |
+
 
 ## Excepciones
 
