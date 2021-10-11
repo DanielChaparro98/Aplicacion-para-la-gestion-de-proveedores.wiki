@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | El usuario debe ingresar todos los datos requeridos en el formulario del proveedor |
 | Postcondiciones | Se agrega en la base de datos el registro del proveedor con todos los campos diligenciados |
-| Mockup| A traves del menú se accederá al apartado registro de proveedor  ![MockupRegistroProveedor](https://user-images.githubusercontent.com/80052130/136117371-b713caf6-f9cf-4b7c-b1ae-731a34916552.PNG)|
+| Mockup| A traves del menú se accederá al apartado registro de proveedor  ![MockupRegistroProveedor](https://user-images.githubusercontent.com/80052130/136867907-c8912bc5-0152-4d90-a937-0e933079379c.PNG)|
 
 ## Flujo
 
