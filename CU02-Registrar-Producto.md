@@ -4,9 +4,9 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | DanielChaparro98 - 30/09/2021 |
-| Nombre | Registrar proveedor |
-| Descripción | Se registrara un   |
-| Datos entrada| correo del docente, clave |
+| Nombre | Registrar producto |
+| Descripción | Se registrara un producto en el sistema   |
+| Datos entrada|  |
 | Datos salida| N/A |
 | Actor | docente|
 | Requerimiento  base  | RQ02|
