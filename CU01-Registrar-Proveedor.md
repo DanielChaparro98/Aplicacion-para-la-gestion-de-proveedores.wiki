@@ -6,7 +6,7 @@
 | Autor | DanielChaparro98 - 30/09/2021 |
 | Nombre | Registrar proveedor |
 | Descripción | Se registrara un proveedor , diligenciando cada campo del formulario correspondiente. |
-| Datos entrada| NIT , nombre ,teléfono |
+| Datos entrada| NIT , nombre ,teléfono, producto |
 | Datos salida| N/A |
 | Actor | Usuario |
 | Requerimiento  base  | RQ01|
