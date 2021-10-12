@@ -27,6 +27,6 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de almacenar|
+| 3. Los campos requeridos son vacíos | 3.1. No almaceno  |
+|  | 3.2. Mensaje en pantalla "Campos requeridos vacíos"|
+|  | 3.3. Volver al formulario eliminar pedido|
