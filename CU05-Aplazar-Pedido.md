@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ02|
 | Precondiciones  | Pedido previamente solicitado y registrado en el sistema |
 | Postcondiciones | N/A |
-| Mockup| ![MockupAplazarPedido](https://user-images.githubusercontent.com/80052130/137025869-8af77f32-365a-4cb2-b7cc-a9ba0fa53fae.PNG)|
+| Mockup| ![MockupAplazarPedido](https://user-images.githubusercontent.com/80052130/137032544-df93a8b1-5ed7-4328-8653-a5543fdc73f2.PNG)|
 
 ## Flujo
 
