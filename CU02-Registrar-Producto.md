@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ02|
 | Precondiciones  | Ingresar la información solicitada en cada de uno de los campos requeridos |
 | Postcondiciones | Registro de un producto en el sistema |
-| Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png)|
+| Mockup| ![MockupRegistroProducto](https://user-images.githubusercontent.com/80052130/137009225-ee498790-a081-4b1e-9927-a087a0a4df97.PNG)|
 
 ## Flujo
 
