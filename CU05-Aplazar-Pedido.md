@@ -5,12 +5,12 @@
 | -----| ---- |
 | Autor | DanielChaparro98 - 30/09/2021 |
 | Nombre | Registrar proveedor |
-| Descripción | Se registrara un   |
-| Datos entrada| correo del docente, clave |
+| Descripción | Se aplazara un pedido en el sistema |
+| Datos entrada| número de pedido, motivo, fecha de entrega |
 | Datos salida| N/A |
-| Actor | docente|
+| Actor | Usuario |
 | Requerimiento  base  | RQ02|
-| Precondiciones  | N/A|
+| Precondiciones  | Pedido previamente solicitado y registrado en el sistema |
 | Postcondiciones | N/A |
 | Mockup| ![MockupAplazarPedido](https://user-images.githubusercontent.com/80052130/137025869-8af77f32-365a-4cb2-b7cc-a9ba0fa53fae.PNG)|
 
