@@ -27,12 +27,9 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 1. Los campos requeridos están vacíos | 1.1. No almaceno el proveedor  |
+| 1. Los campos requeridos están vacíos | 1.1. No almaceno el producto  |
 |  | 1.2. Mensaje en pantalla "Completar campos requeridos"|
-|  | 1.3. Volver al formulario de registro de proveedor|
-| 2. El campo NIT recibe caracteres numéricos, o mayores a 9 dígitos | 2.1. No almaceno proveedor |
-|  | 2.2. Mensaje en pantalla "Solo se aceptan caracteres numéricos , o NIT mayor al tamaño establecido(9)|
-|  | 2.3. Volver al formulario de registro de proveedor|
-| 3. El campo Teléfono recibe caracteres numéricos | 3.1 No almaceno proveedor |
-|  | 3.1. Mensaje en pantalla "Solo se aceptan caracteres numéricos o Teléfono mayor al tamaño establecido(9)|
-|  | 3.2 Volver al formulario de registro de proveedor|
+|  | 1.3. Volver al formulario de registro de producto|
+| 2. El campo número recibe caracteres numéricos, o mayores a 9 dígitos | 2.1. No almaceno producto |
+|  | 2.2. Mensaje en pantalla "Solo se aceptan caracteres numéricos|
+|  | 2.3. Volver al formulario de registro de producto|
