@@ -4,15 +4,15 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | DanielChaparro98 - 30/09/2021 |
-| Nombre | Registrar proveedor |
-| Descripción | Se registrara un   |
-| Datos entrada| correo del docente, clave |
+| Nombre | Registrar pedido |
+| Descripción | Se registrara un pedido en el sistema |
+| Datos entrada| NIT Proveedor , cantidad de productos |
 | Datos salida| N/A |
-| Actor | docente|
+| Actor | Usuario |
 | Requerimiento  base  | RQ02|
-| Precondiciones  | N/A|
+| Precondiciones  | El usuario debe ingresar todos los todos los campos requeridos para solicitar un pedido |
 | Postcondiciones | N/A |
-| Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png)|
+| Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png) |
 
 ## Flujo
 
