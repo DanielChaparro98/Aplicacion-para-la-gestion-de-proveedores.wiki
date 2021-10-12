@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ06|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png)|
+| Mockup| ![MockupActualizarProveedor](https://user-images.githubusercontent.com/80052130/137041260-c36234dc-66c5-4f7c-bcd2-ffb5055439bc.PNG)|
 
 ## Flujo
 
