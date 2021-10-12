@@ -29,4 +29,4 @@
 | -----| ---- |
 | 3. Los campos requeridos son vacíos | 3.1. No almaceno  |
 |  | 3.2. Mensaje en pantalla "Campos requeridos vacíos"|
-|  | 3.3. Volver al formulario eliminar pedido|
+|  | 3.3. Volver al formulario cancelar pedido|
