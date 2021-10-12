@@ -18,11 +18,10 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digita los datos |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que las fechas sean mayores a hoy|
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
+| 1. Digita los datos de los campos requeridos |  |
+| 2. Hacer click sobre botón "Registrar"| 3. Validar que los campos requeridos no estén vacíos  |
+| | 4. Persistir la información, y devolver mensaje de éxito |
+| | 5. Mostrar en pantalla el mensaje de éxito "Producto registrado en el sistema" |
 
 ## Excepciones
 
