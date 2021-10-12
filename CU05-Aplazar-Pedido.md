@@ -18,16 +18,17 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digita los datos |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
+| 1. Llene todos los campos requeridos |  |
+| 2. Hacer click sobre botón "Aplazar pedido"| 3. Validar que los campos no estén vacíos  |
 | | 4. Validar que las fechas sean mayores a hoy|
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
+| | 5. Validar que la fecha de entrega sea un dia anterior al de la fecha en la que se va ha hacer el aplazamiento 
+| | 6. Persistir la información, y devolver mensaje de éxito "Pedido Aplazado" |
+| | 7. Mostrar en pantalla el mensaje de éxito |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
+| 3. Los campos requeridos están vacíos | 3.1. No almaceno |
+|  | 3.2. Mensaje en pantalla "Campos requeridos vacíos"|
 |  | 3.3. Volver a la pantalla de almacenar|
