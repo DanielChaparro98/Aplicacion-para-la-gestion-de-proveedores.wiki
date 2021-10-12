@@ -5,14 +5,14 @@
 | -----| ---- |
 | Autor | DanielChaparro98 - 30/09/2021 |
 | Nombre | Registrar proveedor |
-| Descripción | Se registrara un   |
-| Datos entrada| correo del docente, clave |
+| Descripción | Se cancelara el pedido previamente solicitado en el sistema  |
+| Datos entrada| Número de pedido, Motivo |
 | Datos salida| N/A |
-| Actor | docente|
+| Actor | Usuario |
 | Requerimiento  base  | RQ02|
-| Precondiciones  | N/A|
-| Postcondiciones | N/A |
-| Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png)|
+| Precondiciones  | Un pedido previamente registrado en el sistema en estado de "en proceso".|
+| Postcondiciones | Estado de pedido "cancelado" |
+| Mockup| ![MockupCancelarPedido](https://user-images.githubusercontent.com/80052130/137016614-292f05c2-7dfa-44d1-8bcf-8d14319af095.PNG)|
 
 ## Flujo
 
