@@ -7,7 +7,7 @@
 | Nombre | Visualizar pedidos |
 | Descripción | Se visualizara una lista de pedidos en curso, aplazados, cancelados y realizados   |
 | Datos entrada| N/A |
-| Datos salida| N/A |
+| Datos salida| Número, cantidad producto , estado, fecha entrega |
 | Actor | Usuario |
 | Requerimiento  base  | RQ02|
 | Precondiciones  | N/A |
