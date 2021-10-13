@@ -4,30 +4,26 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | DanielChaparro98 - 30/09/2021 |
-| Nombre | Registrar proveedor |
-| Descripción | Se registrara un   |
-| Datos entrada| correo del docente, clave |
-| Datos salida| N/A |
-| Actor | docente|
+| Nombre | Detalle proveedor |
+| Descripción | Sera posible visualizar el detalle de un proveedor   |
+| Datos entrada| N/A |
+| Datos salida| NIT, nombre, teléfono, producto |
+| Actor | Usuario |
 | Requerimiento  base  | RQ02|
-| Precondiciones  | N/A|
+| Precondiciones  | Proveedor previamente registrado en el sistema |
 | Postcondiciones | N/A |
-| Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png)|
+| Mockup| ![MockupDetalleProveedor](https://user-images.githubusercontent.com/80052130/137066280-0e608d0e-4b3d-4df0-b1d6-357ba00444b6.PNG)|
 
 ## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digita los datos |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que las fechas sean mayores a hoy|
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
+| 1. Visualizar los datos en detalle del proveedor |  |
+| 2. Hacer click sobre botón "Aceptar"| 3. Volverá a la pantalla de visualización de proveedores  |
+
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de almacenar|
+| N/A | N/A  |
