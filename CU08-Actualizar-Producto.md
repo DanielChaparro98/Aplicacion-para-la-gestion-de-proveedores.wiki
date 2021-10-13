@@ -4,30 +4,29 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | DanielChaparro98 - 30/09/2021 |
-| Nombre | Registrar proveedor |
-| Descripción | Se registrara un   |
-| Datos entrada| correo del docente, clave |
+| Nombre | Actualizar Producto |
+| Descripción | Se actualizara un producto previamente registrado en el sistema  |
+| Datos entrada| número, nombre, tipo de producto |
 | Datos salida| N/A |
-| Actor | docente|
+| Actor | usuario |
 | Requerimiento  base  | RQ02|
-| Precondiciones  | N/A|
+| Precondiciones  | Producto previamente registrado en el sistema |
 | Postcondiciones | N/A |
-| Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://user-images.githubusercontent.com/54365595/115477272-32770b80-a209-11eb-8186-ea46ac5a2655.png)|
+| Mockup| ![MockupActualizarProducto](https://user-images.githubusercontent.com/80052130/137064904-39f655ef-54b0-4aa0-a91c-28c55ebe67ad.PNG)|
 
 ## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digita los datos |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que las fechas sean mayores a hoy|
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
+| 1. Digite los campos requeridos |  |
+| 2. Hacer click sobre botón "Actualizar"| 3. Validar que los campos requeridos no estén vacíos  |
+| | 4. Persistir la información, y devolver mensaje de éxito "Producto actualizado" |
+| | 5. Mostrar en pantalla el mensaje de éxito |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de almacenar|
+| 3. Los campos requeridos están vacíos | 3.1. No almaceno  |
+|  | 3.2. Mensaje en pantalla "Campos requeridos vacíos"|
+|  | 3.3. Volver al formulario de actualizar producto |
