@@ -10,8 +10,8 @@
 | Datos salida| N/A |
 | Actor | Usuario |
 | Requerimiento  base  | RQ01|
-| Precondiciones  | El usuario debe ingresar todos los datos requeridos en el formulario del proveedor |
-| Postcondiciones | Se agrega en la base de datos el registro del proveedor con todos los campos diligenciados |
+| Precondiciones  | N/A |
+| Postcondiciones | N/A |
 | Mockup| ![MockupRegistroProveedor](https://user-images.githubusercontent.com/80052130/136867907-c8912bc5-0152-4d90-a937-0e933079379c.PNG)|
 
 ## Flujo
