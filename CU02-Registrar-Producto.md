@@ -10,8 +10,8 @@
 | Datos salida| N/A |
 | Actor | Usuario |
 | Requerimiento  base  | RQ02|
-| Precondiciones  | Ingresar la información solicitada en cada de uno de los campos requeridos |
-| Postcondiciones | Registro de un producto en el sistema |
+| Precondiciones  | N/A |
+| Postcondiciones | N/A |
 | Mockup| ![MockupRegistroProducto](https://user-images.githubusercontent.com/80052130/137009225-ee498790-a081-4b1e-9927-a087a0a4df97.PNG)|
 
 ## Flujo
