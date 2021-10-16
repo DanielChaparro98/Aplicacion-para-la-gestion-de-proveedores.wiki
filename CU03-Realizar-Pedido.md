@@ -20,7 +20,7 @@
 | -----| ---- |
 | 1. Digita los campos requeridos para solicitar un pedido |  |
 | 2. Hacer click sobre botón "Solicitar"| 3. Validar que los datos no estén vacíos  |
-| | 5. Persistir la información, y devolver mensaje de éxito "Su pedido a sido realizado con éxito con numero de pedido #xxxx" |
+| | 5. Persistir la información, y devolver mensaje de éxito "Su pedido a sido realizado con éxito con numero de pedido #xxxx entregado el dia xxxx-xx-xx" |
 | | 6. Mostrar en pantalla el mensaje de éxito |
 
 ## Excepciones
