@@ -9,7 +9,7 @@
 | Datos entrada| N/A |
 | Datos salida| nombre, NIT proveedor ,cantidad de productos, estado , fecha de entrega |
 | Actor | Usuario |
-| Requerimiento  base  | RQ02|
+| Requerimiento  base  | RQ11 |
 | Precondiciones  | Solicitud de pedido previamente registrado en el sistema |
 | Postcondiciones | N/A |
 | Mockup| ![MockupDetallePedido](https://user-images.githubusercontent.com/80052130/137067905-578ac8af-422d-40ad-949b-3315533efdd9.PNG)|
