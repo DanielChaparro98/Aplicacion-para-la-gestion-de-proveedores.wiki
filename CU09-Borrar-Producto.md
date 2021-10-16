@@ -9,7 +9,7 @@
 | Datos entrada| número |
 | Datos salida| N/A |
 | Actor | usuario |
-| Requerimiento  base  | RQ02|
+| Requerimiento  base  | RQ09 |
 | Precondiciones  | Producto previamente registrado en el sistema |
 | Postcondiciones | N/A |
 | Mockup| ![MockupBorrarProducto](https://user-images.githubusercontent.com/80052130/137065816-4ce0fb1b-0107-441a-a810-792eb03aff86.PNG)|
