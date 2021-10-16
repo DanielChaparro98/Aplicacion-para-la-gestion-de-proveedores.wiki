@@ -9,7 +9,7 @@
 | Datos entrada| N/A |
 | Datos salida| Número, cantidad producto , estado, fecha entrega |
 | Actor | Usuario |
-| Requerimiento  base  | RQ02|
+| Requerimiento  base  | RQ12|
 | Precondiciones  | N/A |
 | Postcondiciones | N/A |
 | Mockup| ![MockupListaPedidos](https://user-images.githubusercontent.com/80052130/137069215-1d2a21af-7319-4e6d-aaa7-a0714c1f1d7d.PNG)|
