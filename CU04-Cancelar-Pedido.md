@@ -9,9 +9,9 @@
 | Datos entrada| Número de pedido, Motivo |
 | Datos salida| N/A |
 | Actor | Usuario |
-| Requerimiento  base  | RQ02|
+| Requerimiento  base  | RQ04 |
 | Precondiciones  | Un pedido previamente registrado en el sistema en estado de "en proceso".|
-| Postcondiciones | Estado de pedido "cancelado" |
+| Postcondiciones | N/A |
 | Mockup| ![MockupCancelarPedido](https://user-images.githubusercontent.com/80052130/137016614-292f05c2-7dfa-44d1-8bcf-8d14319af095.PNG)|
 
 ## Flujo
