@@ -6,13 +6,13 @@
 | Autor | DanielChaparro98 - 30/09/2021 |
 | Nombre | Registrar proveedor |
 | Descripción | Se aplazara un pedido en el sistema |
-| Datos entrada| número de pedido, motivo, fecha de entrega |
+| Datos entrada| número de pedido, motivo |
 | Datos salida| N/A |
 | Actor | Usuario |
-| Requerimiento  base  | RQ02|
+| Requerimiento  base  | RQ05|
 | Precondiciones  | Pedido previamente solicitado y registrado en el sistema |
 | Postcondiciones | N/A |
-| Mockup| ![MockupAplazarPedido](https://user-images.githubusercontent.com/80052130/137032544-df93a8b1-5ed7-4328-8653-a5543fdc73f2.PNG)|
+| Mockup| ![MockupAplazarPedido](https://user-images.githubusercontent.com/80052130/137599083-0e0efda5-36bd-4a9b-8f22-a140dee1078f.PNG)|
 
 ## Flujo
 
@@ -22,7 +22,7 @@
 | 2. Hacer click sobre botón "Aplazar pedido"| 3. Validar que los campos no estén vacíos  |
 | | 4. Validar que las fechas sean mayores a hoy|
 | | 5. Validar que la fecha de entrega sea un dia anterior al de la fecha en la que se va ha hacer el aplazamiento 
-| | 6. Persistir la información, y devolver mensaje de éxito "Pedido Aplazado" |
+| | 6. Persistir la información, y devolver mensaje de éxito "Pedido Aplazado con nueva fecha de entrega xxxx-xx-xx" |
 | | 7. Mostrar en pantalla el mensaje de éxito |
 
 ## Excepciones
