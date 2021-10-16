@@ -9,7 +9,7 @@
 | Datos entrada| N/A |
 | Datos salida| NIT, nombre, teléfono , producto |
 | Actor | sistema |
-| Requerimiento  base  | RQ02|
+| Requerimiento  base  | RQ13 |
 | Precondiciones  | Proveedor previamente registrado en el sistema |
 | Postcondiciones | N/A |
 | Mockup| ![MockupListaProveedores](https://user-images.githubusercontent.com/80052130/137071110-b51330c0-c99a-4d34-99b5-2528a1eca0d1.PNG)|
