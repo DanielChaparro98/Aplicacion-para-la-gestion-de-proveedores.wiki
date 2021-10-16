@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | DanielChaparro98 - 30/09/2021 |
 | Nombre | Registrar producto |
-| Descripción | Se registrara un producto en el sistema   |
+| Descripción | Diligenciando los campos correspondientes al formulario ,se registrara un producto en el sistema   |
 | Datos entrada| Número de producto, nombre , tipo |
 | Datos salida| N/A |
 | Actor | Usuario |
