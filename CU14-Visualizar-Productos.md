@@ -9,7 +9,7 @@
 | Datos entrada| N/A |
 | Datos salida| Número, nombre, tipo |
 | Actor | sistema |
-| Requerimiento  base  | RQ02|
+| Requerimiento  base  | RQ14 |
 | Precondiciones  | Productos previamente registrados en el sistema |
 | Postcondiciones | N/A |
 | Mockup| ![MockupListaProductos](https://user-images.githubusercontent.com/80052130/137071876-972a2528-336d-4293-8af8-178b63d137ae.PNG)|
