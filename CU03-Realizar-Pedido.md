@@ -9,8 +9,8 @@
 | Datos entrada| NIT Proveedor , cantidad de productos |
 | Datos salida| N/A |
 | Actor | Usuario |
-| Requerimiento  base  | RQ02|
-| Precondiciones  | El usuario debe ingresar todos los todos los campos requeridos para solicitar un pedido |
+| Requerimiento  base  | RQ03 |
+| Precondiciones  | Debe estar previamente registrado al menos un proveedor y un producto asociado , en la base de datos |
 | Postcondiciones | N/A |
 | Mockup| ![MockupSolicitudPedido](https://user-images.githubusercontent.com/80052130/137013715-a068997a-66df-4ccc-a986-5c4f6938bc69.PNG)|
 
