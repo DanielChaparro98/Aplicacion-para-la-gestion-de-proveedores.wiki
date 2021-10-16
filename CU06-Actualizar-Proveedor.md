@@ -10,7 +10,7 @@
 | Datos salida| N/A |
 | Actor | usuario |
 | Requerimiento  base  | RQ06|
-| Precondiciones  | N/A|
+| Precondiciones  | El proveedor debe ya estar registrado en la base de datos |
 | Postcondiciones | N/A |
 | Mockup| ![MockupActualizarProveedor](https://user-images.githubusercontent.com/80052130/137041260-c36234dc-66c5-4f7c-bcd2-ffb5055439bc.PNG)|
 
