@@ -9,7 +9,7 @@
 | Datos entrada| NIT |
 | Datos salida| N/A |
 | Actor | usuario |
-| Requerimiento  base  | RQ02|
+| Requerimiento  base  | RQ07 |
 | Precondiciones  | Proveedor previamente registrado en la aplicación |
 | Postcondiciones | N/A |
 | Mockup| ![MockupBorrarProveedor](https://user-images.githubusercontent.com/80052130/137043248-2589bd55-a728-4fa2-a000-1ab3a51a4f34.PNG)|
