@@ -1,1 +1,1 @@
-En proceso
+![Diagrama de dominio](https://user-images.githubusercontent.com/80052130/138375477-634255aa-24f5-4899-91fd-f6cf544dbe34.PNG)
