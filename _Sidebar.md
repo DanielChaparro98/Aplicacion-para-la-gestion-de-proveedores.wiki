@@ -6,3 +6,4 @@
 #### Diseño
 * [Modelo de concepto](Modelo-de-concepto)
 * [Diagrama de clases](Diagrama-de-clases)
+* [Modelo persistencia](Modelo_persistencia)
