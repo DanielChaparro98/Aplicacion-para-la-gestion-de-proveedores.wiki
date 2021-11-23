@@ -5,3 +5,4 @@ Prueba de Pedido:
 Prueba de Producto:
 ![Captura de pantalla (17)](https://user-images.githubusercontent.com/80052130/143128177-8ba0bfd1-a294-4570-869f-37ed090e7a87.png)
 Prueba de Pedido:
+![Captura de pantalla (18)](https://user-images.githubusercontent.com/80052130/143129892-43e258d0-1ae9-4e3b-88e8-5f3cad58e51b.png)
