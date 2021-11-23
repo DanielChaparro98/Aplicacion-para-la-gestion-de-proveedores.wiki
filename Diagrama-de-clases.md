@@ -1,1 +1,1 @@
-![DiagramaClases](https://user-images.githubusercontent.com/80052130/138376899-26928e4d-48a1-4f94-ba97-f401c02ee6da.PNG)
+![Proyecto](https://user-images.githubusercontent.com/80052130/143141313-1982d447-b559-4d6c-9d2b-1ded53693633.png)
