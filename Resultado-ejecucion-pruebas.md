@@ -4,3 +4,4 @@ Prueba de Pedido:
 ![Captura de pantalla (16)](https://user-images.githubusercontent.com/80052130/143125917-0f23481d-b729-4d42-b9b9-299137ae5cea.png)
 Prueba de Producto:
 ![Captura de pantalla (17)](https://user-images.githubusercontent.com/80052130/143128177-8ba0bfd1-a294-4570-869f-37ed090e7a87.png)
+Prueba de Pedido:
