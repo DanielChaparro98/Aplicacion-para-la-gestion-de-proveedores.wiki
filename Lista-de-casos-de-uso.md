@@ -9,8 +9,6 @@
 | [CU07](CU07-Borrar-Proveedor)   | Borrar proveedor             | Media     |
 | [CU08](CU08-Actualizar-Producto)   | Actualizar producto          | Media     |
 | [CU09](CU09-Borrar-Producto)   | Borrar producto              | Media     |
-| [CU10](CU10-Visualizar-Detalle-Proveedor)   | Visualizar detalle proveedor | Media     |
-| [CU11](CU11-Visualizar-detalle-pedido)   | Visualizar detalle pedido    | Media     |
-| [CU12](CU12-Visualizar-Pedidos)   | Visualizar pedidos           | Media     |
-| [CU13](CU13-Visualizar-Proveedores)   | Visualizar proveedores       | Media     |
-| [CU14](CU14-Visualizar-Productos)   | Visualizar productos         | Media     |
+| [CU10](CU12-Visualizar-Pedidos)   | Visualizar pedidos           | Media     |
+| [CU11](CU13-Visualizar-Proveedores)   | Visualizar proveedores       | Media     |
+| [CU12](CU14-Visualizar-Productos)   | Visualizar productos         | Media     |
