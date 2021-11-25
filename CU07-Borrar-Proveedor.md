@@ -12,8 +12,7 @@
 | Requerimiento  base  | RQ07 |
 | Precondiciones  | Proveedor previamente registrado en la aplicación |
 | Postcondiciones | N/A |
-| Mockup| ![eliminarProveedor](https://user-images.githubusercontent.com/80052130/143381104-ec277221-43f4-4de6-abb9-814f1cd0298f.PNG)
-)|
+| Mockup| ![eliminarProveedor](https://user-images.githubusercontent.com/80052130/143381104-ec277221-43f4-4de6-abb9-814f1cd0298f.PNG)|
 
 ## Flujo
 
