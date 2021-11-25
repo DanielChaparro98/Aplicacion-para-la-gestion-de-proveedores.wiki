@@ -1,1 +1,1 @@
-![Proyecto](https://user-images.githubusercontent.com/80052130/143467465-243cc30f-966e-4e50-8966-c8ae57f34d6f.png)
+![Proyecto](https://user-images.githubusercontent.com/80052130/143508126-0f8bd0e4-323a-4399-ba65-79fd4a456477.png)
