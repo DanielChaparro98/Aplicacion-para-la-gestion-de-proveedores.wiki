@@ -1,1 +1,1 @@
-![flujo](https://user-images.githubusercontent.com/80052130/143472676-e2b17f58-463b-4aeb-afab-092e456efba6.png)
+![flujo](https://user-images.githubusercontent.com/80052130/143508274-834b01b9-052d-4410-8a23-2872efe9c405.png)
