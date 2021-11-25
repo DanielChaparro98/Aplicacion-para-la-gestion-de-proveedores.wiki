@@ -1,1 +1,1 @@
-En construcción
+![flujo](https://user-images.githubusercontent.com/80052130/143472676-e2b17f58-463b-4aeb-afab-092e456efba6.png)
