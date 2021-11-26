@@ -5,3 +5,7 @@ Aplicación back office para la gestión de proveedores , se puede cancelar o ap
 
 ### Cliente: Kevin Yefrey Rojas
 ###  Desarrollador: Daniel Felipe Chaparro
+| Código | Elementos  | 
+|--------|---------|
+| 1      | Jdk11 |
+| 2      | Netbeans y eclipse|
